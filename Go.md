@@ -7,7 +7,7 @@
 
 ## Tutorials
 
-* [Learn Go With Tests](https://github.com/quii/learn-go-with-tests) or [Gitbook](https://quii.gitbook.io/learn-go-with-tests)
+* [Learn Go With Tests](https://github.com/quii/learn-go-with-tests) or [Gitbook version](https://quii.gitbook.io/learn-go-with-tests)
 * [Go Database/SQL Tutorial](http://go-database-sql.org/)
 
 ## Blogs
