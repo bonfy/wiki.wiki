@@ -1,5 +1,3 @@
-# Go
-
 Go Programming Language
 
 ## Articles
